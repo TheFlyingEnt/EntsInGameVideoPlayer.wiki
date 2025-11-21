@@ -16,7 +16,7 @@ dependencies {
 ```
 
 
-## Adding EntsVideoPlayer as a Dependency
+## API Overview
 The API exposes one main class:
 ```
 public class EntsVideoAPI {
