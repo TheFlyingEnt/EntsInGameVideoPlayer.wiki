@@ -3,7 +3,7 @@ Welcome to the Ents In‑Game Video Player API documentation. This wiki explains
 
 * How to install and set up the mod
 * How to call the API from another mod
-* How to play local and remote (URL‑based) videos
+* How to play local , remote (URL‑based) videos and texture pack base.
 * How to use commands
 * How to register custom cutscenes
 * Full code examples
